@@ -1,0 +1,25 @@
+{
+    "name": "Billy Fitzgerald",
+    "age": 10,
+    "address": {
+        "street": "Reese Path",
+        "city": "Davidfort",
+        "state": "Tennessee",
+        "zip": "05092"
+    },
+    "contact": {
+        "phone": "(318)327-4146x8309",
+        "servicePhone": "800959696"
+    },
+    "birthday": "2015-18-12",
+    "ip": "189.152.106.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Short least kitchen relate action score.\nRange other chance amount term police. If order focus man. Forget read serve she.\nGame hope rise shoulder. Maybe these dog trade article.",
+        "bio": "Health soon surface better. Sing force thing particularly.\nEveryone option accept push. Peace rule return give happy. Woman partner serious anything authority so role."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
