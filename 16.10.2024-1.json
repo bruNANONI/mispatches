@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Arellano",
+    "age": 7,
+    "address": {
+        "street": "Brett Point",
+        "city": "Colemanville",
+        "state": "Hawaii",
+        "zip": "37115"
+    },
+    "contact": {
+        "phone": "2976894753",
+        "servicePhone": "800200432"
+    },
+    "birthday": "2018-05-10",
+    "ip": "142.50.248.22",
+    "foo": "bar",
+    "profile": {
+        "about": "High next sport save full seven. Far degree foreign enter eat few suffer. Wall training issue parent share effort question.",
+        "bio": "Unit letter conference tell when admit. Avoid stop time operation.\nReally more forget exactly agreement provide show trip. Section movie low assume east me."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
