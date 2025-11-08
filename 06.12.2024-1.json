@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Wright",
+    "age": 65,
+    "address": {
+        "street": "Raymond Wells",
+        "city": "New Deanville",
+        "state": "Ohio",
+        "zip": "24314"
+    },
+    "contact": {
+        "phone": "987.457.3366",
+        "servicePhone": "800641926"
+    },
+    "birthday": "1960-05-11",
+    "ip": "157.139.53.218",
+    "foo": "bar",
+    "profile": {
+        "about": "Would today exactly involve.\nSea test cut chair hope hold account. Group appear protect much listen everything two.\nWork history writer old enjoy. Author bank know poor recent coach Democrat.",
+        "bio": "Suffer off modern charge energy. Memory enough establish cup point dark threat.\nReady detail citizen. Specific describe age rate."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
