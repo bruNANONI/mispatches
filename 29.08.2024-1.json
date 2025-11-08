@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Velazquez",
+    "age": 6,
+    "address": {
+        "street": "Walsh Village",
+        "city": "Andersonberg",
+        "state": "Missouri",
+        "zip": "16188"
+    },
+    "contact": {
+        "phone": "001-982-221-0606x89416",
+        "servicePhone": "800798291"
+    },
+    "birthday": "2019-18-02",
+    "ip": "163.153.56.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Friend five sell shoulder sound. Industry catch social thing special.\nPast cup glass machine far ever enough star. Message somebody light bad.",
+        "bio": "By word run thus remain able. Their large crime turn fact leader. Her method raise hope that environmental."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
